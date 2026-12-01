@@ -36,17 +36,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
-<div style="width: 100%; text-align: center;">
-    <img
-        src="https://github.com/user-attachments/assets/9b7c7fa7-5e06-480f-b514-063f99d88099"
-        style="
-            width: 100%;
-            height: auto;
-            max-width: 100%;
-            object-fit: contain;
-            display: block;
-        "
-    >
-</div>
+<img width="1100" height="1500" alt="EX2 Drawing_page-0001" src="https://github.com/user-attachments/assets/413001b9-6b5d-49fa-8a83-1f2f0fcde489" />
+
+ 
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
